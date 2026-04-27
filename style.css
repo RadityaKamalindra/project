@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+}
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 250px;
+  background: #0f0f0f;
+  padding: 25px;
+  border-right: 1px solid #222;
+}
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+.menu a {
+  display: block;
+  text-decoration: none;
+  color: #ddd;
+  background: #151515;
+  padding: 14px 16px;
+  border: 1px solid #222;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  padding: 45px 30px;
+  background: linear-gradient(135deg, #111, #050505);
+  border-bottom: 1px solid #222;
+}
+.badge {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 30px;
+  color: #bbb;
+  font-size: 12px;
+}
+.hero-title {
+  font-size: 48px;
+  font-weight: 200;
+  letter-spacing: 3px;
+  margin-top: 15px;
+}
+.hero-sub {
+  color: #aaa;
+  margin-top: 10px;
+}
+main {
+  padding: 30px;
+}
+.banner {
+  background: #111;
+  padding: 25px;
+  border: 1px solid #222;
+  border-radius: 18px;
+  margin-bottom: 30px;
+}
+.banner img,
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+.section-title {
+  font-size: 28px;
+  font-weight: 300;
+  margin-bottom: 18px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.card {
+  background: #111;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid #222;
+}
+.card h3 {
+  margin: 12px 0 8px;
+}
+.card p {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.5;
+}
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #222;
+  color: #777;
+}
+@media (max-width: 992px) {
+  .sidebar {
+    width: 210px;
+  }
+  .hero-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #222;
+  }
+  .menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .hero-title {
+    font-size: 30px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
